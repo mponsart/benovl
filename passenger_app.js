@@ -14,5 +14,3 @@ if (fs.existsSync(serverEntry)) {
 	})
 }
 
-// Keep a default export so bundlers expecting one do not fail.
-export default {}

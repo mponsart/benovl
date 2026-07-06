@@ -2,7 +2,7 @@
 node_modules/
 
 # Build output
-.output/
+# .output/ — committed for O2switch deployment (no build step on server)
 .nuxt/
 dist/
 
